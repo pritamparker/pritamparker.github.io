@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Pritam Kumar Singh - Portfolio",
-  description: "Software Engineering Leader/Developer with 9+ years of experience building scalable mobile and web applications",
+  description: "Lead Software Engineer with 10+ years building high-scale backend services, async workflows, AI/LLM-powered products and React platforms",
 };
 
 export default function RootLayout({
